@@ -14,3 +14,20 @@ MeteorFalls_1F_1R_EventScript_OpenStevensCave::
 	setmetatile 5, 2, METATILE_MeteorFalls_CaveEntrance_Right, TRUE
 	return
 
+`
+	
+script MeteorFalls_Trigger_Flashback1{
+	lockall
+	delay(16)
+	playmoncry(SPECIES_ABSOL, CRY_MODE_NORMAL)
+	delay(16)
+	special(SpawnCameraObject)
+	applymovement(LOCALID_CAMERA, CameraFB1)
+	waitmovement
+	releaseall
+	end
+}
+
+movement CameraFB1{
+	walk_left * 4
+}
