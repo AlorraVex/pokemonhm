@@ -1292,6 +1292,14 @@ void ResetTrickHouseNuggetFlag(void)
     FlagClear(flag);
 }
 
+bool32 CheckLeadMonSpecies(void)
+{
+    if (GetMonData(&gParties[B_TRAINER_PLAYER][GetLeadMonIndex()], MON_DATA_SPECIES) == VarGet(VAR_TEMP_0))
+        return TRUE;
+
+    return FALSE;
+}
+
 bool8 CheckLeadMonCool(void)
 {
     if (GetMonData(&gParties[B_TRAINER_PLAYER][GetLeadMonIndex()], MON_DATA_COOL) < 200)
@@ -4578,6 +4586,15 @@ void EnterCode(void)
     DoNamingScreen(NAMING_SCREEN_CODE, gStringVar2, 0, 0, 0, CB2_ReturnToFieldContinueScript);
 }
 
+void GetPasswordFeedback(void)
+{
+    static const u8 sText_SampleCode[] = _("Eternity");
+    if (!StringCompare(gStringVar2, sText_SampleCode))
+        gSpecialVar_Result = 1;
+    else
+        gSpecialVar_Result = 0;
+}
+
 void GetCodeFeedback(void)
 {
     static const u8 sText_SampleCode[] = _("SampleCode");
@@ -5778,4 +5795,9 @@ bool8 CheckAddCoins(void)
         return FALSE;
     else
         return TRUE;
+}
+
+void ChooseItemFromBag(void)
+{
+    GoToBagMenu(ITEMMENULOCATION_CHOOSE_ITEM, POCKETS_COUNT, CB2_ReturnToFieldContinueScript);
 }

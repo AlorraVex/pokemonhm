@@ -9347,12 +9347,32 @@
     {
       "id": "LAYOUT_BURNT_FOREST",
       "name": "BurntForest_Layout",
-      "width": 31,
+      "width": 32,
       "height": 20,
       "primary_tileset": "gTileset_General",
       "secondary_tileset": "gTileset_Lavaridge",
       "border_filepath": "data/layouts/BurntForest/border.bin",
       "blockdata_filepath": "data/layouts/BurntForest/map.bin"
+    },
+    {
+      "id": "LAYOUT_RADIANT_BUNKER",
+      "name": "RadiantBunker_Layout",
+      "width": 11,
+      "height": 11,
+      "primary_tileset": "gTileset_General",
+      "secondary_tileset": "gTileset_Facility",
+      "border_filepath": "data/layouts/RadiantBunker/border.bin",
+      "blockdata_filepath": "data/layouts/RadiantBunker/map.bin"
+    },
+    {
+      "id": "LAYOUT_METEOR_FALLS_CONNECTION",
+      "name": "MeteorFalls_Connection_Layout",
+      "width": 10,
+      "height": 8,
+      "primary_tileset": "gTileset_General",
+      "secondary_tileset": "gTileset_MeteorFalls",
+      "border_filepath": "data/layouts/MeteorFalls_Connection/border.bin",
+      "blockdata_filepath": "data/layouts/MeteorFalls_Connection/map.bin"
     }
   ]
 }

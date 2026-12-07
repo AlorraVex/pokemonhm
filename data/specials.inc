@@ -285,6 +285,8 @@ gSpecials::
 	def_special ScriptMenu_CreatePCMultichoice, waitstate=1
 	def_special AccessHallOfFamePC, waitstate=1
 	def_special Special_ShowDiploma, waitstate=1
+	def_special CheckLeadMonSpecies
+	def_special IsBridgeBuilt
 	def_special CheckLeadMonCool
 	def_special CheckLeadMonBeauty
 	def_special CheckLeadMonCute
@@ -407,6 +409,7 @@ gSpecials::
 	def_special SetQuizLadyState_GivePrize
 	def_special ClearQuizLadyPlayerAnswer
 	def_special Script_QuizLadyOpenBagMenu, waitstate=1
+	def_special ChooseItemFromBag
 	def_special ClearQuizLadyQuestionAndAnswer
 	def_special QuizLadySetCustomQuestion, waitstate=1
 	def_special QuizLadyTakePrizeForCustomQuiz
@@ -563,6 +566,7 @@ gSpecials::
 	def_special Script_GetChosenMonDefensiveIVs
 	def_special UseBlankMessageToCancelPokemonPic
 	def_special EnterCode
+	def_special GetPasswordFeedback
 	def_special GetCodeFeedback
 	def_special SetHiddenNature
 	def_special SetAbility
@@ -639,3 +643,4 @@ gSpecials::
 	def_special UpdateTrainerCardPhotoIcons
 	def_special StickerManGetBragFlags
 	def_special CheckAddCoins
+	def_special ChooseItemFromBag

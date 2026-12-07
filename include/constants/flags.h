@@ -58,12 +58,12 @@
 #define FLAG_HIDE_BALL_BAG           0x24 
 #define FLAG_EEVEE_FOLLOWING         0x25
 #define FLAG_EEVEE_OBTAINED          0x26
-#define FLAG_UNUSED_0x027    0x27 // Unused Flag
-#define FLAG_UNUSED_0x028    0x28 // Unused Flag
-#define FLAG_UNUSED_0x029    0x29 // Unused Flag
-#define FLAG_UNUSED_0x02A    0x2A // Unused Flag
-#define FLAG_UNUSED_0x02B    0x2B // Unused Flag
-#define FLAG_UNUSED_0x02C    0x2C // Unused Flag
+#define FLAG_FREEZE_DRY_DISCOVERED   0x27
+#define FLAG_PASSWORD_ENTERED        0x28
+#define FLAG_BERRY_GARDEN_OPEN       0x29
+#define FLAG_NOIBAT_OBTAINED         0x2A
+#define FLAG_NOIBAT_BERRY            0x2B
+#define FLAG_DRAGON_BREATH_DISCOVERED    0x2C
 #define FLAG_UNUSED_0x02D    0x2D // Unused Flag
 #define FLAG_UNUSED_0x02E    0x2E // Unused Flag
 #define FLAG_UNUSED_0x02F    0x2F // Unused Flag
@@ -664,8 +664,8 @@
 #define FLAG_HIDDEN_ITEM_ROUTE_123_RARE_CANDY                (FLAG_HIDDEN_ITEMS_START + 0x6E)
 #define FLAG_HIDDEN_ITEM_ROUTE_105_BIG_PEARL                 (FLAG_HIDDEN_ITEMS_START + 0x6F)
 
-#define FLAG_UNUSED_0x264  0x264 // Unused Flag
-#define FLAG_UNUSED_0x265  0x265 // Unused Flag
+#define FLAG_HIDDEN_ITEM_BERRY_KEY  0x264
+#define FLAG_ITEM_LANETTES_HOUSE_POKEBALL      0x265
 #define FLAG_UNUSED_0x266  0x266 // Unused Flag
 #define FLAG_UNUSED_0x267  0x267 // Unused Flag
 #define FLAG_UNUSED_0x268  0x268 // Unused Flag
@@ -1350,7 +1350,7 @@
 #define FLAG_SYS_POKEMON_GET                         (SYSTEM_FLAGS + 0x0) // FLAG_0x860
 #define FLAG_SYS_POKEDEX_GET                         (SYSTEM_FLAGS + 0x1)
 #define FLAG_SYS_POKENAV_GET                         (SYSTEM_FLAGS + 0x2)
-#define FLAG_SYS_BAG_GET                            (SYSTEM_FLAGS + 0x3) // When bag is obtained with Pichu.
+#define FLAG_SYS_BAG_GET                             (SYSTEM_FLAGS + 0x3) // When bag is obtained with Pichu.
 #define FLAG_SYS_GAME_CLEAR                          (SYSTEM_FLAGS + 0x4)
 #define FLAG_SYS_CHAT_USED                           (SYSTEM_FLAGS + 0x5)
 #define FLAG_UNLOCKED_TRENDY_SAYINGS                 (SYSTEM_FLAGS + 0x6)
