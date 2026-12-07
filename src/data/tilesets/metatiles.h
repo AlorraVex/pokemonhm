@@ -414,3 +414,18 @@ const u16 gMetatileAttributes_PorytilesPrimaryTutorial[] = INCBIN_U16("data/tile
 
 const u16 gMetatiles_GeneralNew[] = INCBIN_U16("data/tilesets/primary/general_new/metatiles.bin");
 const u16 gMetatileAttributes_GeneralNew[] = INCBIN_U16("data/tilesets/primary/general_new/metatile_attributes.bin");
+
+const u16 gMetatiles_GeneralSnow[] = INCBIN_U16("data/tilesets/primary/general_snow/metatiles.bin");
+const u16 gMetatileAttributes_GeneralSnow[] = INCBIN_U16("data/tilesets/primary/general_snow/metatile_attributes.bin");
+
+const u16 gMetatiles_GeneralSnowy[] = INCBIN_U16("data/tilesets/primary/general_snowy/metatiles.bin");
+const u16 gMetatileAttributes_GeneralSnowy[] = INCBIN_U16("data/tilesets/primary/general_snowy/metatile_attributes.bin");
+
+const u16 gMetatiles_general_snowy[] = INCBIN_U16("data/tilesets/primary/general_snowy/metatiles.bin");
+const u16 gMetatileAttributes_general_snowy[] = INCBIN_U16("data/tilesets/primary/general_snowy/metatile_attributes.bin");
+
+const u16 gMetatiles_Fallarbor_N[] = INCBIN_U16("data/tilesets/secondary/fallarbor_n/metatiles.bin");
+const u16 gMetatileAttributes_Fallarbor_N[] = INCBIN_U16("data/tilesets/secondary/fallarbor_n/metatile_attributes.bin");
+
+const u16 gMetatiles_MeteorFalls_N[] = INCBIN_U16("data/tilesets/secondary/meteor_falls_n/metatiles.bin");
+const u16 gMetatileAttributes_MeteorFalls_N[] = INCBIN_U16("data/tilesets/secondary/meteor_falls_n/metatile_attributes.bin");
