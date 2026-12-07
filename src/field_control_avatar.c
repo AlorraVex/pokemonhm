@@ -654,6 +654,14 @@ static const u8 *GetInteractedWaterScript(struct MapPosition *unused1, u8 metati
      )
         return EventScript_WaterIsIcy;
 
+    if (MetatileBehavior_IsIcyLake(metatileBehavior) == TRUE && FlagGet(FLAG_FREEZE_DRY_DISCOVERED) && PartyHasEeveeOrGlaceon() == TRUE
+     )
+        return EventScript_CreateIceLake;
+
+    if (MetatileBehavior_IsIcyLake(metatileBehavior) == TRUE && PartyHasEeveeOrGlaceon() == FALSE
+     )
+        return EventScript_LakeIsIcy;
+
     if (MetatileBehavior_IsWaterfall(metatileBehavior) == TRUE
      && CheckFollowerNPCFlag(FOLLOWER_NPC_FLAG_CAN_WATERFALL)
      )

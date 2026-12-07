@@ -590,7 +590,9 @@ extern const u8 MossdeepCity_SpaceCenter_2F_EventScript_RivalRayquazaCall[];
 extern const u8 SSTidalCorridor_EventScript_ReachedStepCount[];
 extern const u8 EventScript_FallDownHoleMtPyre[];
 extern const u8 EventScript_CreateIceBridge[];
+extern const u8 EventScript_CreateIceLake[];
 extern const u8 EventScript_WaterIsIcy[];
+extern const u8 EventScript_LakeIsIcy[];
 
 // Secret Base
 extern const u8 SecretBase_EventScript_PC[];

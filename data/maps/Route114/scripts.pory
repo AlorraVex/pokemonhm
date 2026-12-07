@@ -353,6 +353,23 @@ script Route114_Trigger_Bridge1Surf {
 script Route114_Trigger_Bridge1Land {
 
 	lockall
+	setvar(VAR_ICE_BRIDGE_X, 11)
+	setvar(VAR_ICE_BRIDGE_Y, 13)
+	specialvar(VAR_RESULT, IsBridgeBuilt)
+	if(var(VAR_RESULT) == TRUE) {
+		setmetatile(12, 13, 0x135, 0)
+		setmetatile(11, 13, 0x135, 0)
+		setmetatile(10, 13, 0x135, 0)
+		setmetatile(9, 13, 0x135, 0)
+	}
+		else{
+			setmetatile(12, 13, 0x1E3, 1)
+    		setmetatile(11, 13, 0x000, 1)
+			setmetatile(10, 13, 0x000, 1)
+			setmetatile(9, 13, 0x135, 1)
+		}
+
+	special(DrawWholeMapView)
 	releaseall
 	end
 

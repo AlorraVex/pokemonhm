@@ -1025,6 +1025,14 @@ bool8 MetatileBehavior_IsIcyWater(u8 metatileBehavior)
         return FALSE;
 }
 
+bool8 MetatileBehavior_IsIcyLake(u8 metatileBehavior)
+{
+    if (metatileBehavior == MB_ICY_LAKE)
+        return TRUE;
+    else
+        return FALSE;
+}
+
 bool8 MetatileBehavior_IsFortreeBridge(u8 metatileBehavior)
 {
     if (metatileBehavior == MB_FORTREE_BRIDGE)
