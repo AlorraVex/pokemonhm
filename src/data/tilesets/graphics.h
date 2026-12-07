@@ -3086,3 +3086,98 @@ const u16 gTilesetPalettes_GeneralNew[][16] =
 };
 
 const u32 gTilesetTiles_GeneralNew[] = INCBIN_U32("data/tilesets/primary/general_new/tiles.4bpp.lz");
+
+const u16 gTilesetPalettes_GeneralSnow[][16] =
+{
+    INCBIN_U16("data/tilesets/primary/general_snow/palettes/00.gbapal"),
+    INCBIN_U16("data/tilesets/primary/general_snow/palettes/01.gbapal"),
+    INCBIN_U16("data/tilesets/primary/general_snow/palettes/02.gbapal"),
+    INCBIN_U16("data/tilesets/primary/general_snow/palettes/03.gbapal"),
+    INCBIN_U16("data/tilesets/primary/general_snow/palettes/04.gbapal"),
+    INCBIN_U16("data/tilesets/primary/general_snow/palettes/05.gbapal"),
+    INCBIN_U16("data/tilesets/primary/general_snow/palettes/06.gbapal"),
+    INCBIN_U16("data/tilesets/primary/general_snow/palettes/07.gbapal"),
+    INCBIN_U16("data/tilesets/primary/general_snow/palettes/08.gbapal"),
+    INCBIN_U16("data/tilesets/primary/general_snow/palettes/09.gbapal"),
+    INCBIN_U16("data/tilesets/primary/general_snow/palettes/10.gbapal"),
+    INCBIN_U16("data/tilesets/primary/general_snow/palettes/11.gbapal"),
+    INCBIN_U16("data/tilesets/primary/general_snow/palettes/12.gbapal"),
+};
+
+const u32 gTilesetTiles_GeneralSnow[] = INCBIN_U32("data/tilesets/primary/general_snow/tiles.4bpp.lz");
+
+const u16 gTilesetPalettes_GeneralSnowy[][16] =
+{
+    INCBIN_U16("data/tilesets/primary/general_snowy/palettes/00.gbapal"),
+    INCBIN_U16("data/tilesets/primary/general_snowy/palettes/01.gbapal"),
+    INCBIN_U16("data/tilesets/primary/general_snowy/palettes/02.gbapal"),
+    INCBIN_U16("data/tilesets/primary/general_snowy/palettes/03.gbapal"),
+    INCBIN_U16("data/tilesets/primary/general_snowy/palettes/04.gbapal"),
+    INCBIN_U16("data/tilesets/primary/general_snowy/palettes/05.gbapal"),
+    INCBIN_U16("data/tilesets/primary/general_snowy/palettes/06.gbapal"),
+    INCBIN_U16("data/tilesets/primary/general_snowy/palettes/07.gbapal"),
+    INCBIN_U16("data/tilesets/primary/general_snowy/palettes/08.gbapal"),
+    INCBIN_U16("data/tilesets/primary/general_snowy/palettes/09.gbapal"),
+    INCBIN_U16("data/tilesets/primary/general_snowy/palettes/10.gbapal"),
+    INCBIN_U16("data/tilesets/primary/general_snowy/palettes/11.gbapal"),
+    INCBIN_U16("data/tilesets/primary/general_snowy/palettes/12.gbapal"),
+};
+
+const u32 gTilesetTiles_GeneralSnowy[] = INCBIN_U32("data/tilesets/primary/general_snowy/tiles.4bpp.lz");
+
+const u16 gTilesetPalettes_general_snowy[][16] =
+{
+    INCBIN_U16("data/tilesets/primary/general_snowy/palettes/00.gbapal"),
+    INCBIN_U16("data/tilesets/primary/general_snowy/palettes/01.gbapal"),
+    INCBIN_U16("data/tilesets/primary/general_snowy/palettes/02.gbapal"),
+    INCBIN_U16("data/tilesets/primary/general_snowy/palettes/03.gbapal"),
+    INCBIN_U16("data/tilesets/primary/general_snowy/palettes/04.gbapal"),
+    INCBIN_U16("data/tilesets/primary/general_snowy/palettes/05.gbapal"),
+    INCBIN_U16("data/tilesets/primary/general_snowy/palettes/06.gbapal"),
+    INCBIN_U16("data/tilesets/primary/general_snowy/palettes/07.gbapal"),
+    INCBIN_U16("data/tilesets/primary/general_snowy/palettes/08.gbapal"),
+    INCBIN_U16("data/tilesets/primary/general_snowy/palettes/09.gbapal"),
+    INCBIN_U16("data/tilesets/primary/general_snowy/palettes/10.gbapal"),
+    INCBIN_U16("data/tilesets/primary/general_snowy/palettes/11.gbapal"),
+    INCBIN_U16("data/tilesets/primary/general_snowy/palettes/12.gbapal"),
+};
+
+const u32 gTilesetTiles_general_snowy[] = INCBIN_U32("data/tilesets/primary/general_snowy/tiles.4bpp.lz");
+
+const u16 gTilesetPalettes_Fallarbor_N[][16] =
+{
+    INCBIN_U16("data/tilesets/secondary/fallarbor_n/palettes/00.gbapal"),
+    INCBIN_U16("data/tilesets/secondary/fallarbor_n/palettes/01.gbapal"),
+    INCBIN_U16("data/tilesets/secondary/fallarbor_n/palettes/02.gbapal"),
+    INCBIN_U16("data/tilesets/secondary/fallarbor_n/palettes/03.gbapal"),
+    INCBIN_U16("data/tilesets/secondary/fallarbor_n/palettes/04.gbapal"),
+    INCBIN_U16("data/tilesets/secondary/fallarbor_n/palettes/05.gbapal"),
+    INCBIN_U16("data/tilesets/secondary/fallarbor_n/palettes/06.gbapal"),
+    INCBIN_U16("data/tilesets/secondary/fallarbor_n/palettes/07.gbapal"),
+    INCBIN_U16("data/tilesets/secondary/fallarbor_n/palettes/08.gbapal"),
+    INCBIN_U16("data/tilesets/secondary/fallarbor_n/palettes/09.gbapal"),
+    INCBIN_U16("data/tilesets/secondary/fallarbor_n/palettes/10.gbapal"),
+    INCBIN_U16("data/tilesets/secondary/fallarbor_n/palettes/11.gbapal"),
+    INCBIN_U16("data/tilesets/secondary/fallarbor_n/palettes/12.gbapal"),
+};
+
+const u32 gTilesetTiles_Fallarbor_N[] = INCBIN_U32("data/tilesets/secondary/fallarbor_n/tiles.4bpp.lz");
+
+const u16 gTilesetPalettes_MeteorFalls_N[][16] =
+{
+    INCBIN_U16("data/tilesets/secondary/meteor_falls_n/palettes/00.gbapal"),
+    INCBIN_U16("data/tilesets/secondary/meteor_falls_n/palettes/01.gbapal"),
+    INCBIN_U16("data/tilesets/secondary/meteor_falls_n/palettes/02.gbapal"),
+    INCBIN_U16("data/tilesets/secondary/meteor_falls_n/palettes/03.gbapal"),
+    INCBIN_U16("data/tilesets/secondary/meteor_falls_n/palettes/04.gbapal"),
+    INCBIN_U16("data/tilesets/secondary/meteor_falls_n/palettes/05.gbapal"),
+    INCBIN_U16("data/tilesets/secondary/meteor_falls_n/palettes/06.gbapal"),
+    INCBIN_U16("data/tilesets/secondary/meteor_falls_n/palettes/07.gbapal"),
+    INCBIN_U16("data/tilesets/secondary/meteor_falls_n/palettes/08.gbapal"),
+    INCBIN_U16("data/tilesets/secondary/meteor_falls_n/palettes/09.gbapal"),
+    INCBIN_U16("data/tilesets/secondary/meteor_falls_n/palettes/10.gbapal"),
+    INCBIN_U16("data/tilesets/secondary/meteor_falls_n/palettes/11.gbapal"),
+    INCBIN_U16("data/tilesets/secondary/meteor_falls_n/palettes/12.gbapal"),
+};
+
+const u32 gTilesetTiles_MeteorFalls_N[] = INCBIN_U32("data/tilesets/secondary/meteor_falls_n/tiles.4bpp.lz");

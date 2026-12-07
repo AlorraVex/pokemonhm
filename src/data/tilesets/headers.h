@@ -1563,3 +1563,58 @@ const struct Tileset gTileset_GeneralNew =
     .metatileAttributes = gMetatileAttributes_GeneralNew,
     .callback = NULL,
 };
+
+const struct Tileset gTileset_GeneralSnow =
+{
+    .isCompressed = TRUE,
+    .isSecondary = FALSE,
+    .tiles = gTilesetTiles_GeneralSnow,
+    .palettes = gTilesetPalettes_GeneralSnow,
+    .metatiles = gMetatiles_GeneralSnow,
+    .metatileAttributes = gMetatileAttributes_GeneralSnow,
+    .callback = NULL,
+};
+
+const struct Tileset gTileset_GeneralSnowy =
+{
+    .isCompressed = TRUE,
+    .isSecondary = FALSE,
+    .tiles = gTilesetTiles_GeneralSnowy,
+    .palettes = gTilesetPalettes_GeneralSnowy,
+    .metatiles = gMetatiles_GeneralSnowy,
+    .metatileAttributes = gMetatileAttributes_GeneralSnowy,
+    .callback = NULL,
+};
+
+const struct Tileset gTileset_general_snowy =
+{
+    .isCompressed = TRUE,
+    .isSecondary = FALSE,
+    .tiles = gTilesetTiles_general_snowy,
+    .palettes = gTilesetPalettes_general_snowy,
+    .metatiles = gMetatiles_general_snowy,
+    .metatileAttributes = gMetatileAttributes_general_snowy,
+    .callback = NULL,
+};
+
+const struct Tileset gTileset_Fallarbor_N =
+{
+    .isCompressed = TRUE,
+    .isSecondary = TRUE,
+    .tiles = gTilesetTiles_Fallarbor_N,
+    .palettes = gTilesetPalettes_Fallarbor_N,
+    .metatiles = gMetatiles_Fallarbor_N,
+    .metatileAttributes = gMetatileAttributes_Fallarbor_N,
+    .callback = NULL,
+};
+
+const struct Tileset gTileset_MeteorFalls_N =
+{
+    .isCompressed = TRUE,
+    .isSecondary = TRUE,
+    .tiles = gTilesetTiles_MeteorFalls_N,
+    .palettes = gTilesetPalettes_MeteorFalls_N,
+    .metatiles = gMetatiles_MeteorFalls_N,
+    .metatileAttributes = gMetatileAttributes_MeteorFalls_N,
+    .callback = NULL,
+};
