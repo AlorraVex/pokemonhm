@@ -1564,17 +1564,6 @@ const struct Tileset gTileset_GeneralNew =
     .callback = NULL,
 };
 
-const struct Tileset gTileset_GeneralSnow =
-{
-    .isCompressed = TRUE,
-    .isSecondary = FALSE,
-    .tiles = gTilesetTiles_GeneralSnow,
-    .palettes = gTilesetPalettes_GeneralSnow,
-    .metatiles = gMetatiles_GeneralSnow,
-    .metatileAttributes = gMetatileAttributes_GeneralSnow,
-    .callback = NULL,
-};
-
 const struct Tileset gTileset_GeneralSnowy =
 {
     .isCompressed = TRUE,

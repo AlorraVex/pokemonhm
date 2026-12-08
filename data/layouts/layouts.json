@@ -325,7 +325,7 @@
       "name": "Route114_Layout",
       "width": 40,
       "height": 80,
-      "primary_tileset": "gTileset_general_snowy",
+      "primary_tileset": "gTileset_GeneralSnowy",
       "secondary_tileset": "gTileset_Fallarbor_N",
       "border_filepath": "data/layouts/Route114/border.bin",
       "blockdata_filepath": "data/layouts/Route114/map.bin",
@@ -9369,8 +9369,8 @@
       "name": "MeteorFalls_Connection_Layout",
       "width": 10,
       "height": 8,
-      "primary_tileset": "gTileset_General",
-      "secondary_tileset": "gTileset_MeteorFalls",
+      "primary_tileset": "gTileset_GeneralSnowy",
+      "secondary_tileset": "gTileset_MeteorFalls_N",
       "border_filepath": "data/layouts/MeteorFalls_Connection/border.bin",
       "blockdata_filepath": "data/layouts/MeteorFalls_Connection/map.bin"
     }

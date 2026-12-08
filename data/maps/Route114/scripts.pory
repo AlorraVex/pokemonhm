@@ -191,8 +191,7 @@ const FLAG_NOIBAT_OBTAINED = 0x2A
 
 script Route114_OnTransition{
 	if(flag(FLAG_BERRY_GARDEN_OPEN)){
-	setmetatile(30, 39, 0x001, 0)
-	setmetatile(30, 38, 0x133, 1)
+	setmetatile(29, 40, 0x001, 0)
 	}
 
 	if(flag(FLAG_NOIBAT_BERRY) == TRUE && flag(FLAG_NOIBAT_OBTAINED) == FALSE){
@@ -207,8 +206,7 @@ script Route114_OnTransition{
 
 script Route114_OnResume{
 	if(flag(FLAG_BERRY_GARDEN_OPEN)){
-	setmetatile(30, 39, 0x001, 0)
-	setmetatile(30, 38, 0x133, 1)
+	setmetatile(29, 40, 0x001, 0)
 	}
 
 	if(flag(FLAG_NOIBAT_BERRY) == TRUE && flag(FLAG_NOIBAT_OBTAINED) == FALSE){
@@ -296,10 +294,10 @@ script Route114_EventScript_FirstFreezeDry {
 			delay(8)
 			playse(SE_M_BLIZZARD2)
 			delay(16)
-			setmetatile(12, 13, 0x135, 0)
-       		setmetatile(11, 13, 0x135, 0)
-        	setmetatile(10, 13, 0x135, 0)
-        	setmetatile(9, 13, 0x135, 0)
+			setmetatile(12, 13, 0x32C, 0)
+       		setmetatile(11, 13, 0x32C, 0)
+        	setmetatile(10, 13, 0x32C, 0)
+        	setmetatile(9, 13, 0x32C, 0)
 			setflag (FLAG_FREEZE_DRY_DISCOVERED)
 			removeobject(6)
         	special(DrawWholeMapView)
@@ -329,19 +327,19 @@ script Route114_Trigger_Bridge1Surf {
 
 	lockall
 	setvar(VAR_ICE_BRIDGE_X, 11)
-	setvar(VAR_ICE_BRIDGE_Y, 13)
+	setvar(VAR_ICE_BRIDGE_Y, 14)
 	specialvar(VAR_RESULT, IsBridgeBuilt)
 	if(var(VAR_RESULT) == TRUE) {
-		setmetatile(12, 13, 0x135, 1)
-   		setmetatile(11, 13, 0x135, 1)
-    	setmetatile(10, 13, 0x135, 1)
-    	setmetatile(9, 13, 0x135, 1)
+		setmetatile(12, 14, 0x32C, 1)
+   		setmetatile(11, 14, 0x32C, 1)
+    	setmetatile(10, 14, 0x32C, 1)
+    	setmetatile(9, 14, 0x32C, 1)
 	}
 		else{
-			setmetatile(12, 13, 0x1B6, 0)
-    		setmetatile(11, 13, 0x000, 0)
-			setmetatile(10, 13, 0x000, 0)
-			setmetatile(9, 13, 0x1A2, 0)
+			setmetatile(12, 14, 0x2DC, 0)
+    		setmetatile(11, 14, 0x22C, 0)
+			setmetatile(10, 14, 0x22C, 0)
+			setmetatile(9, 14, 0x2D9, 0)
 		}
 
 	special(DrawWholeMapView)
@@ -354,19 +352,19 @@ script Route114_Trigger_Bridge1Land {
 
 	lockall
 	setvar(VAR_ICE_BRIDGE_X, 11)
-	setvar(VAR_ICE_BRIDGE_Y, 13)
+	setvar(VAR_ICE_BRIDGE_Y, 14)
 	specialvar(VAR_RESULT, IsBridgeBuilt)
 	if(var(VAR_RESULT) == TRUE) {
-		setmetatile(12, 13, 0x135, 0)
-		setmetatile(11, 13, 0x135, 0)
-		setmetatile(10, 13, 0x135, 0)
-		setmetatile(9, 13, 0x135, 0)
+		setmetatile(12, 14, 0x32C, 0)
+		setmetatile(11, 14, 0x32C, 0)
+		setmetatile(10, 14, 0x32C, 0)
+		setmetatile(9, 14, 0x32C, 0)
 	}
 		else{
-			setmetatile(12, 13, 0x1E3, 1)
-    		setmetatile(11, 13, 0x000, 1)
-			setmetatile(10, 13, 0x000, 1)
-			setmetatile(9, 13, 0x135, 1)
+			setmetatile(12, 14, 0x2DC, 1)
+    		setmetatile(11, 14, 0x22C, 1)
+			setmetatile(10, 14, 0x22C, 1)
+			setmetatile(9, 14, 0x2D9, 1)
 		}
 
 	special(DrawWholeMapView)
@@ -384,14 +382,14 @@ script Route114_Trigger_Bridge2Surf {
 	setvar(VAR_ICE_BRIDGE_Y, 17)
 	specialvar(VAR_RESULT, IsBridgeBuilt)
 	if(var(VAR_RESULT) == TRUE) {
-		setmetatile(3, 16, 0x135, 1)
-   		setmetatile(3, 17, 0x135, 1)
-    	setmetatile(3, 18, 0x135, 1)
+		setmetatile(3, 16, 0x32C, 1)
+   		setmetatile(3, 17, 0x32C, 1)
+    	setmetatile(3, 18, 0x32C, 1)
 	}
 		else{
-			setmetatile(12, 16, 0x1E3, 0)
-    		setmetatile(11, 17, 0x000, 0)
-			setmetatile(10, 18, 0x000, 0)
+			setmetatile(3, 16, 0x271, 0)
+    		setmetatile(3, 17, 0x22C, 0)
+			setmetatile(3, 18, 0x22C, 0)
 		}
 
 	special(DrawWholeMapView)
@@ -407,14 +405,14 @@ script Route114_Trigger_Bridge2Land {
 	setvar(VAR_ICE_BRIDGE_Y, 17)
 	specialvar(VAR_RESULT, IsBridgeBuilt)
 	if(var(VAR_RESULT) == TRUE) {
-		setmetatile(3, 16, 0x135, 0)
-		setmetatile(3, 17, 0x135, 0)
-		setmetatile(3, 18, 0x135, 0)
+		setmetatile(3, 16, 0x32C, 0)
+		setmetatile(3, 17, 0x32C, 0)
+		setmetatile(3, 18, 0x32C, 0)
 	}
 		else{
-			setmetatile(3, 16, 0x1E3, 1)
-    		setmetatile(3, 17, 0x000, 1)
-			setmetatile(3, 18, 0x000, 1)
+		setmetatile(3, 16, 0x271, 1)
+    	setmetatile(3, 17, 0x22C, 1)
+		setmetatile(3, 18, 0x22C, 1)
 		}
 
 	special(DrawWholeMapView)
@@ -429,15 +427,17 @@ script Route114_Trigger_Bridge3Surf {
 
 	lockall
 	setvar(VAR_ICE_BRIDGE_X, 8)
-	setvar(VAR_ICE_BRIDGE_Y, 27)
+	setvar(VAR_ICE_BRIDGE_Y, 26)
 	specialvar(VAR_RESULT, IsBridgeBuilt)
 	if(var(VAR_RESULT) == TRUE) {
-		setmetatile(8, 27, 0x135, 1)
-   		setmetatile(9, 27, 0x135, 1)
+		setmetatile(7, 26, 0x32C, 1)
+		setmetatile(8, 26, 0x32C, 1)
+   		setmetatile(9, 26, 0x32C, 1)
 	}
 		else{
-			setmetatile(8, 27, 0x1A2, 0)
-    		setmetatile(9, 27, 0x1B6, 0)
+			setmetatile(7, 26, 0x2D9, 0)
+			setmetatile(8, 26, 0x22C, 0)
+    		setmetatile(9, 26, 0x2DC, 0)
 		}
 
 	special(DrawWholeMapView)
@@ -450,15 +450,17 @@ script Route114_Trigger_Bridge3Land {
 
 	lockall
 	setvar(VAR_ICE_BRIDGE_X, 8)
-	setvar(VAR_ICE_BRIDGE_Y, 27)
+	setvar(VAR_ICE_BRIDGE_Y, 26)
 	specialvar(VAR_RESULT, IsBridgeBuilt)
 	if(var(VAR_RESULT) == TRUE) {
-		setmetatile(8, 27, 0x135, 0)
-		setmetatile(9, 27, 0x135, 0)
+		setmetatile(7, 26, 0x32C, 0)
+		setmetatile(8, 26, 0x32C, 0)
+   		setmetatile(9, 26, 0x32C, 0)
 	}
 		else{
-			setmetatile(8, 27, 0x1A2, 1)
-    		setmetatile(9, 27, 0x1B6, 1)
+			setmetatile(7, 26, 0x2D9, 1)
+			setmetatile(8, 26, 0x22C, 1)
+    		setmetatile(9, 26, 0x2DC, 1)
 		}
 
 	special(DrawWholeMapView)
@@ -474,8 +476,7 @@ script Route114_EventScript_SecretDoor{
 		if (var(VAR_RESULT) == YES){
 			playse(SE_DOOR)
 			waitse
-			setmetatile(30, 39, 0x001, 0)
-			setmetatile(30, 38, 0x133, 1)
+			setmetatile(29, 40, 0x001, 0)
 			removeobject(7)
 			special(DrawWholeMapView)
 			setflag(FLAG_BERRY_GARDEN_OPEN)
