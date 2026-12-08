@@ -2286,6 +2286,27 @@ void CreateIceBridge(void)
 
 }
 
+void CreateIceLake(void)
+{
+    s16 x, y;
+    s16 leftx = (VarGet(VAR_ICE_LAKE_LX) + MAP_OFFSET);
+    s16 lefty = (VarGet(VAR_ICE_LAKE_LY) + MAP_OFFSET);
+    s16 rightx = (VarGet(VAR_ICE_LAKE_RX) + MAP_OFFSET);
+    s16 righty = (VarGet(VAR_ICE_LAKE_RY) + MAP_OFFSET);
+    u16 tilebehavior = MapGridGetMetatileBehaviorAt(leftx, lefty);
+
+    if(MetatileBehavior_IsIcyLake(tilebehavior) == TRUE){
+        for(x = leftx; x <= rightx; x++)
+        {
+            for (y = lefty; y <= righty; y++){
+            {
+                MapGridSetMetatileIdAt(x, y, METATILE_General_IceBridgePlaceholder);
+            }
+            }
+        }
+    }
+}
+
 bool32 IsBridgeBuilt(void)
 {
     s16 x = (VarGet(VAR_ICE_BRIDGE_X) + MAP_OFFSET);

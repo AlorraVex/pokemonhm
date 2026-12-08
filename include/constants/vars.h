@@ -238,12 +238,12 @@
 #define VAR_SOOTOPOLIS_WALLACE_STATE                     0x40D8
 #define VAR_HAS_TALKED_TO_SEAFLOOR_CAVERN_ENTRANCE_GRUNT 0x40D9
 #define VAR_REGISTER_BIRCH_STATE                         0x40DA
-#define VAR_ICE_BRIDGE_X                                0x40DB 
-#define VAR_ICE_BRIDGE_Y                                0x40DC 
-#define VAR_GIFT_PICHU_SLOT                              0x40DD
-#define VAR_GIFT_UNUSED_1                                0x40DE // Var is written to, but never read
-#define VAR_GIFT_UNUSED_2                                0x40DF // Var is written to, but never read
-#define VAR_GIFT_UNUSED_3                                0x40E0 // Var is written to, but never read
+#define VAR_ICE_BRIDGE_X                                 0x40DB 
+#define VAR_ICE_BRIDGE_Y                                 0x40DC 
+#define VAR_ICE_LAKE_LX                                  0x40DD
+#define VAR_ICE_LAKE_LY                                  0x40DE 
+#define VAR_ICE_LAKE_RX                                  0x40DF 
+#define VAR_ICE_LAKE_RY                                  0x40E0 
 #define VAR_GIFT_UNUSED_4                                0x40E1 // Var is written to, but never read
 #define VAR_GIFT_UNUSED_5                                0x40E2 // Var is written to, but never read
 #define VAR_GIFT_UNUSED_6                                0x40E3 // Var is written to, but never read

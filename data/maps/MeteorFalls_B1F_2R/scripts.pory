@@ -3,3 +3,114 @@ MeteorFalls_B1F_2R_MapScripts::
 	.byte 0
 
 `
+script EventScript_CreateIceLake{
+	lockall
+	setvar(VAR_ICE_LAKE_LX, 4)
+	setvar(VAR_ICE_LAKE_LY, 6)
+	setvar(VAR_ICE_LAKE_RX, 6)
+	setvar(VAR_ICE_LAKE_RY, 12)
+	checkspecies(SPECIES_EEVEE)
+		if(var(VAR_RESULT) == TRUE){
+			msgbox(FreezeWater, MSGBOX_YESNO)
+			if(var(VAR_RESULT) == YES){
+				delay(16)
+				playmoncry (SPECIES_EEVEE, CRY_MODE_NORMAL)
+				waitmoncry
+				delay(8)
+				playse(SE_M_BLIZZARD2)
+				delay(16)
+				callnative(CreateIceLake)
+				setmetatile(3, 5, 0x135, 0)
+				setmetatile(4, 5, 0x135, 0)
+				setmetatile(5, 5, 0x135, 0)
+				setmetatile(6, 5, 0x135, 0)
+				setmetatile(7, 5, 0x135, 0)
+				setmetatile(3, 6, 0x135, 0)
+				setmetatile(3, 7, 0x135, 0)
+				setmetatile(3, 8, 0x135, 0)
+				setmetatile(3, 9, 0x135, 0)
+				setmetatile(3, 10, 0x135, 0)
+				setmetatile(3, 11, 0x135, 0)
+				setmetatile(3, 12, 0x135, 0)
+				setmetatile(3, 13, 0x135, 0)
+				setmetatile(3, 6, 0x135, 0)
+				setmetatile(7, 6, 0x135, 0)
+				setmetatile(7, 7, 0x135, 0)
+				setmetatile(7, 8, 0x135, 0)
+				setmetatile(7, 9, 0x135, 0)
+				setmetatile(7, 10, 0x135, 0)
+				setmetatile(7, 11, 0x135, 0)
+				setmetatile(7, 12, 0x135, 0)
+				setmetatile(7, 13, 0x135, 0)
+				setmetatile(7, 6, 0x135, 0)
+				setmetatile(4, 13, 0x135, 0)
+				setmetatile(5, 13, 0x135, 0)
+				setmetatile(6, 13, 0x135, 0)
+				delay(16)
+			}
+		}
+	else{
+		checkspecies(SPECIES_GLACEON)
+		if(var(VAR_RESULT) == TRUE){
+			msgbox(FreezeWaterGlaceon, MSGBOX_YESNO)
+			if(var(VAR_RESULT) == YES){
+				delay(16)
+				playmoncry (SPECIES_GLACEON, CRY_MODE_NORMAL)
+				waitmoncry
+				delay(8)
+				playse(SE_M_BLIZZARD2)
+				delay(16)
+				callnative(CreateIceLake)
+				setmetatile(3, 5, 0x135, 0)
+				setmetatile(4, 5, 0x135, 0)
+				setmetatile(5, 5, 0x135, 0)
+				setmetatile(6, 5, 0x135, 0)
+				setmetatile(7, 5, 0x135, 0)
+				setmetatile(3, 6, 0x135, 0)
+				setmetatile(3, 7, 0x135, 0)
+				setmetatile(3, 8, 0x135, 0)
+				setmetatile(3, 9, 0x135, 0)
+				setmetatile(3, 10, 0x135, 0)
+				setmetatile(3, 11, 0x135, 0)
+				setmetatile(3, 12, 0x135, 0)
+				setmetatile(3, 13, 0x135, 0)
+				setmetatile(3, 6, 0x135, 0)
+				setmetatile(7, 6, 0x135, 0)
+				setmetatile(7, 7, 0x135, 0)
+				setmetatile(7, 8, 0x135, 0)
+				setmetatile(7, 9, 0x135, 0)
+				setmetatile(7, 10, 0x135, 0)
+				setmetatile(7, 11, 0x135, 0)
+				setmetatile(7, 12, 0x135, 0)
+				setmetatile(7, 13, 0x135, 0)
+				setmetatile(7, 6, 0x135, 0)
+				setmetatile(4, 13, 0x135, 0)
+				setmetatile(5, 13, 0x135, 0)
+				setmetatile(6, 13, 0x135, 0)
+				delay(16)
+			}
+		}
+	}
+	special(DrawWholeMapView)
+	releaseall
+	end
+}
+
+script EventScript_LakeIsIcy{
+	lock
+	msgbox("The water here is icy.")
+	release
+	end
+}
+
+text FreezeWater{
+	"The water here is icy.\n" 
+	"Have Eevee freeze it?"
+}
+
+text FreezeWaterGlaceon{
+	"The water here is icy.\n" 
+	"Have Glaceon freeze it?"
+}
+
+

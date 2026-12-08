@@ -651,524 +651,555 @@ Route114_Trigger_Bridge1Land::
 # 355 "data/maps/Route114/scripts.pory"
 	lockall
 # 356 "data/maps/Route114/scripts.pory"
+	setvar VAR_ICE_BRIDGE_X, 11
+# 357 "data/maps/Route114/scripts.pory"
+	setvar VAR_ICE_BRIDGE_Y, 13
+# 358 "data/maps/Route114/scripts.pory"
+	specialvar VAR_RESULT, IsBridgeBuilt
+# 359 "data/maps/Route114/scripts.pory"
+	compare VAR_RESULT, TRUE
+	goto_if_eq Route114_Trigger_Bridge1Land_2
+# 366 "data/maps/Route114/scripts.pory"
+	setmetatile 12, 13, 0x1E3, 1
+# 367 "data/maps/Route114/scripts.pory"
+	setmetatile 11, 13, 0x000, 1
+# 368 "data/maps/Route114/scripts.pory"
+	setmetatile 10, 13, 0x000, 1
+# 369 "data/maps/Route114/scripts.pory"
+	setmetatile 9, 13, 0x135, 1
+Route114_Trigger_Bridge1Land_1:
+# 372 "data/maps/Route114/scripts.pory"
+	special DrawWholeMapView
+# 373 "data/maps/Route114/scripts.pory"
 	releaseall
 	end
 
+Route114_Trigger_Bridge1Land_2:
+# 360 "data/maps/Route114/scripts.pory"
+	setmetatile 12, 13, 0x135, 0
+# 361 "data/maps/Route114/scripts.pory"
+	setmetatile 11, 13, 0x135, 0
+# 362 "data/maps/Route114/scripts.pory"
+	setmetatile 10, 13, 0x135, 0
+# 363 "data/maps/Route114/scripts.pory"
+	setmetatile 9, 13, 0x135, 0
+	goto Route114_Trigger_Bridge1Land_1
+
 
 Route114_Trigger_Bridge2Surf::
-# 365 "data/maps/Route114/scripts.pory"
+# 382 "data/maps/Route114/scripts.pory"
 	lockall
-# 366 "data/maps/Route114/scripts.pory"
+# 383 "data/maps/Route114/scripts.pory"
 	setvar VAR_ICE_BRIDGE_X, 3
-# 367 "data/maps/Route114/scripts.pory"
+# 384 "data/maps/Route114/scripts.pory"
 	setvar VAR_ICE_BRIDGE_Y, 17
-# 368 "data/maps/Route114/scripts.pory"
+# 385 "data/maps/Route114/scripts.pory"
 	specialvar VAR_RESULT, IsBridgeBuilt
-# 369 "data/maps/Route114/scripts.pory"
+# 386 "data/maps/Route114/scripts.pory"
 	compare VAR_RESULT, TRUE
 	goto_if_eq Route114_Trigger_Bridge2Surf_2
-# 375 "data/maps/Route114/scripts.pory"
+# 392 "data/maps/Route114/scripts.pory"
 	setmetatile 12, 16, 0x1E3, 0
-# 376 "data/maps/Route114/scripts.pory"
+# 393 "data/maps/Route114/scripts.pory"
 	setmetatile 11, 17, 0x000, 0
-# 377 "data/maps/Route114/scripts.pory"
+# 394 "data/maps/Route114/scripts.pory"
 	setmetatile 10, 18, 0x000, 0
 Route114_Trigger_Bridge2Surf_1:
-# 380 "data/maps/Route114/scripts.pory"
+# 397 "data/maps/Route114/scripts.pory"
 	special DrawWholeMapView
-# 381 "data/maps/Route114/scripts.pory"
+# 398 "data/maps/Route114/scripts.pory"
 	releaseall
 	end
 
 Route114_Trigger_Bridge2Surf_2:
-# 370 "data/maps/Route114/scripts.pory"
+# 387 "data/maps/Route114/scripts.pory"
 	setmetatile 3, 16, 0x135, 1
-# 371 "data/maps/Route114/scripts.pory"
+# 388 "data/maps/Route114/scripts.pory"
 	setmetatile 3, 17, 0x135, 1
-# 372 "data/maps/Route114/scripts.pory"
+# 389 "data/maps/Route114/scripts.pory"
 	setmetatile 3, 18, 0x135, 1
 	goto Route114_Trigger_Bridge2Surf_1
 
 
 Route114_Trigger_Bridge2Land::
-# 388 "data/maps/Route114/scripts.pory"
+# 405 "data/maps/Route114/scripts.pory"
 	lockall
-# 389 "data/maps/Route114/scripts.pory"
+# 406 "data/maps/Route114/scripts.pory"
 	setvar VAR_ICE_BRIDGE_X, 3
-# 390 "data/maps/Route114/scripts.pory"
+# 407 "data/maps/Route114/scripts.pory"
 	setvar VAR_ICE_BRIDGE_Y, 17
-# 391 "data/maps/Route114/scripts.pory"
+# 408 "data/maps/Route114/scripts.pory"
 	specialvar VAR_RESULT, IsBridgeBuilt
-# 392 "data/maps/Route114/scripts.pory"
+# 409 "data/maps/Route114/scripts.pory"
 	compare VAR_RESULT, TRUE
 	goto_if_eq Route114_Trigger_Bridge2Land_2
-# 398 "data/maps/Route114/scripts.pory"
+# 415 "data/maps/Route114/scripts.pory"
 	setmetatile 3, 16, 0x1E3, 1
-# 399 "data/maps/Route114/scripts.pory"
+# 416 "data/maps/Route114/scripts.pory"
 	setmetatile 3, 17, 0x000, 1
-# 400 "data/maps/Route114/scripts.pory"
+# 417 "data/maps/Route114/scripts.pory"
 	setmetatile 3, 18, 0x000, 1
 Route114_Trigger_Bridge2Land_1:
-# 403 "data/maps/Route114/scripts.pory"
+# 420 "data/maps/Route114/scripts.pory"
 	special DrawWholeMapView
-# 404 "data/maps/Route114/scripts.pory"
+# 421 "data/maps/Route114/scripts.pory"
 	releaseall
 	end
 
 Route114_Trigger_Bridge2Land_2:
-# 393 "data/maps/Route114/scripts.pory"
+# 410 "data/maps/Route114/scripts.pory"
 	setmetatile 3, 16, 0x135, 0
-# 394 "data/maps/Route114/scripts.pory"
+# 411 "data/maps/Route114/scripts.pory"
 	setmetatile 3, 17, 0x135, 0
-# 395 "data/maps/Route114/scripts.pory"
+# 412 "data/maps/Route114/scripts.pory"
 	setmetatile 3, 18, 0x135, 0
 	goto Route114_Trigger_Bridge2Land_1
 
 
 Route114_Trigger_Bridge3Surf::
-# 413 "data/maps/Route114/scripts.pory"
+# 430 "data/maps/Route114/scripts.pory"
 	lockall
-# 414 "data/maps/Route114/scripts.pory"
+# 431 "data/maps/Route114/scripts.pory"
 	setvar VAR_ICE_BRIDGE_X, 8
-# 415 "data/maps/Route114/scripts.pory"
+# 432 "data/maps/Route114/scripts.pory"
 	setvar VAR_ICE_BRIDGE_Y, 27
-# 416 "data/maps/Route114/scripts.pory"
+# 433 "data/maps/Route114/scripts.pory"
 	specialvar VAR_RESULT, IsBridgeBuilt
-# 417 "data/maps/Route114/scripts.pory"
+# 434 "data/maps/Route114/scripts.pory"
 	compare VAR_RESULT, TRUE
 	goto_if_eq Route114_Trigger_Bridge3Surf_2
-# 422 "data/maps/Route114/scripts.pory"
+# 439 "data/maps/Route114/scripts.pory"
 	setmetatile 8, 27, 0x1A2, 0
-# 423 "data/maps/Route114/scripts.pory"
+# 440 "data/maps/Route114/scripts.pory"
 	setmetatile 9, 27, 0x1B6, 0
 Route114_Trigger_Bridge3Surf_1:
-# 426 "data/maps/Route114/scripts.pory"
+# 443 "data/maps/Route114/scripts.pory"
 	special DrawWholeMapView
-# 427 "data/maps/Route114/scripts.pory"
+# 444 "data/maps/Route114/scripts.pory"
 	releaseall
 	end
 
 Route114_Trigger_Bridge3Surf_2:
-# 418 "data/maps/Route114/scripts.pory"
+# 435 "data/maps/Route114/scripts.pory"
 	setmetatile 8, 27, 0x135, 1
-# 419 "data/maps/Route114/scripts.pory"
+# 436 "data/maps/Route114/scripts.pory"
 	setmetatile 9, 27, 0x135, 1
 	goto Route114_Trigger_Bridge3Surf_1
 
 
 Route114_Trigger_Bridge3Land::
-# 434 "data/maps/Route114/scripts.pory"
+# 451 "data/maps/Route114/scripts.pory"
 	lockall
-# 435 "data/maps/Route114/scripts.pory"
+# 452 "data/maps/Route114/scripts.pory"
 	setvar VAR_ICE_BRIDGE_X, 8
-# 436 "data/maps/Route114/scripts.pory"
+# 453 "data/maps/Route114/scripts.pory"
 	setvar VAR_ICE_BRIDGE_Y, 27
-# 437 "data/maps/Route114/scripts.pory"
+# 454 "data/maps/Route114/scripts.pory"
 	specialvar VAR_RESULT, IsBridgeBuilt
-# 438 "data/maps/Route114/scripts.pory"
+# 455 "data/maps/Route114/scripts.pory"
 	compare VAR_RESULT, TRUE
 	goto_if_eq Route114_Trigger_Bridge3Land_2
-# 443 "data/maps/Route114/scripts.pory"
+# 460 "data/maps/Route114/scripts.pory"
 	setmetatile 8, 27, 0x1A2, 1
-# 444 "data/maps/Route114/scripts.pory"
+# 461 "data/maps/Route114/scripts.pory"
 	setmetatile 9, 27, 0x1B6, 1
 Route114_Trigger_Bridge3Land_1:
-# 447 "data/maps/Route114/scripts.pory"
+# 464 "data/maps/Route114/scripts.pory"
 	special DrawWholeMapView
-# 448 "data/maps/Route114/scripts.pory"
+# 465 "data/maps/Route114/scripts.pory"
 	releaseall
 	end
 
 Route114_Trigger_Bridge3Land_2:
-# 439 "data/maps/Route114/scripts.pory"
+# 456 "data/maps/Route114/scripts.pory"
 	setmetatile 8, 27, 0x135, 0
-# 440 "data/maps/Route114/scripts.pory"
+# 457 "data/maps/Route114/scripts.pory"
 	setmetatile 9, 27, 0x135, 0
 	goto Route114_Trigger_Bridge3Land_1
 
 
 Route114_EventScript_SecretDoor::
-# 454 "data/maps/Route114/scripts.pory"
-	lockall
-# 455 "data/maps/Route114/scripts.pory"
-	goto_if_set FLAG_HIDDEN_ITEM_BERRY_KEY, Route114_EventScript_SecretDoor_2
 # 471 "data/maps/Route114/scripts.pory"
-	msgbox Route114_EventScript_SecretDoor_Text_0
+	lockall
 # 472 "data/maps/Route114/scripts.pory"
+	goto_if_set FLAG_HIDDEN_ITEM_BERRY_KEY, Route114_EventScript_SecretDoor_2
+# 488 "data/maps/Route114/scripts.pory"
+	msgbox Route114_EventScript_SecretDoor_Text_0
+# 489 "data/maps/Route114/scripts.pory"
 	releaseall
 	end
 
 Route114_EventScript_SecretDoor_1:
-# 475 "data/maps/Route114/scripts.pory"
+# 492 "data/maps/Route114/scripts.pory"
 	releaseall
 	end
 
 Route114_EventScript_SecretDoor_2:
-# 456 "data/maps/Route114/scripts.pory"
+# 473 "data/maps/Route114/scripts.pory"
 	msgbox OpenDoor, MSGBOX_YESNO
-# 457 "data/maps/Route114/scripts.pory"
+# 474 "data/maps/Route114/scripts.pory"
 	compare VAR_RESULT, YES
 	goto_if_eq Route114_EventScript_SecretDoor_5
-# 467 "data/maps/Route114/scripts.pory"
+# 484 "data/maps/Route114/scripts.pory"
 	releaseall
 	end
 
 Route114_EventScript_SecretDoor_5:
-# 458 "data/maps/Route114/scripts.pory"
+# 475 "data/maps/Route114/scripts.pory"
 	playse SE_DOOR
-# 459 "data/maps/Route114/scripts.pory"
+# 476 "data/maps/Route114/scripts.pory"
 	waitse
-# 460 "data/maps/Route114/scripts.pory"
+# 477 "data/maps/Route114/scripts.pory"
 	setmetatile 30, 39, 0x001, 0
-# 461 "data/maps/Route114/scripts.pory"
+# 478 "data/maps/Route114/scripts.pory"
 	setmetatile 30, 38, 0x133, 1
-# 462 "data/maps/Route114/scripts.pory"
+# 479 "data/maps/Route114/scripts.pory"
 	removeobject 7
-# 463 "data/maps/Route114/scripts.pory"
+# 480 "data/maps/Route114/scripts.pory"
 	special DrawWholeMapView
-# 464 "data/maps/Route114/scripts.pory"
+# 481 "data/maps/Route114/scripts.pory"
 	setflag 0x29
 	goto Route114_EventScript_SecretDoor_1
 
 
 Route114_EventScript_BerryPedestal::
-# 480 "data/maps/Route114/scripts.pory"
+# 497 "data/maps/Route114/scripts.pory"
 	lockall
-# 481 "data/maps/Route114/scripts.pory"
+# 498 "data/maps/Route114/scripts.pory"
 	goto_if_unset 0x2B, Route114_EventScript_BerryPedestal_2
-# 500 "data/maps/Route114/scripts.pory"
+# 517 "data/maps/Route114/scripts.pory"
 	goto_if_unset 0x2A, Route114_EventScript_BerryPedestal_3
-# 503 "data/maps/Route114/scripts.pory"
+# 520 "data/maps/Route114/scripts.pory"
 	goto_if_set 0x2A, Route114_EventScript_BerryPedestal_4
 Route114_EventScript_BerryPedestal_1:
-# 506 "data/maps/Route114/scripts.pory"
+# 523 "data/maps/Route114/scripts.pory"
 	releaseall
 	end
 
 Route114_EventScript_BerryPedestal_2:
-# 482 "data/maps/Route114/scripts.pory"
+# 499 "data/maps/Route114/scripts.pory"
 	checkitem ITEM_PERSIM_BERRY, 1
-# 483 "data/maps/Route114/scripts.pory"
+# 500 "data/maps/Route114/scripts.pory"
 	compare VAR_RESULT, TRUE
 	goto_if_eq Route114_EventScript_BerryPedestal_8
-# 494 "data/maps/Route114/scripts.pory"
+# 511 "data/maps/Route114/scripts.pory"
 	msgbox Route114_EventScript_BerryPedestal_Text_0
 	goto Route114_EventScript_BerryPedestal_1
 
 Route114_EventScript_BerryPedestal_3:
-# 501 "data/maps/Route114/scripts.pory"
+# 518 "data/maps/Route114/scripts.pory"
 	goto Route114_EventScript_NoibatJoin
 	goto Route114_EventScript_BerryPedestal_1
 
 Route114_EventScript_BerryPedestal_4:
-# 504 "data/maps/Route114/scripts.pory"
+# 521 "data/maps/Route114/scripts.pory"
 	msgbox Route114_EventScript_BerryPedestal_Text_1
 	goto Route114_EventScript_BerryPedestal_1
 
 Route114_EventScript_BerryPedestal_8:
-# 484 "data/maps/Route114/scripts.pory"
+# 501 "data/maps/Route114/scripts.pory"
 	msgbox PlaceItem, MSGBOX_YESNO
-# 485 "data/maps/Route114/scripts.pory"
+# 502 "data/maps/Route114/scripts.pory"
 	compare VAR_RESULT, YES
 	goto_if_eq Route114_EventScript_BerryPedestal_11
 	goto Route114_EventScript_BerryPedestal_1
 
 Route114_EventScript_BerryPedestal_11:
-# 486 "data/maps/Route114/scripts.pory"
+# 503 "data/maps/Route114/scripts.pory"
 	chooseitem
-# 487 "data/maps/Route114/scripts.pory"
+# 504 "data/maps/Route114/scripts.pory"
 	goto_if_eq VAR_ITEM_ID, ITEM_PERSIM_BERRY, Route114_EventScript_NoibatBerry
-# 488 "data/maps/Route114/scripts.pory"
+# 505 "data/maps/Route114/scripts.pory"
 	goto Route114_EventScript_WrongItem
 	goto Route114_EventScript_BerryPedestal_1
 
 
 Route114_EventScript_NoibatBerry::
-# 511 "data/maps/Route114/scripts.pory"
+# 528 "data/maps/Route114/scripts.pory"
 	removeitem ITEM_PERSIM_BERRY
-# 512 "data/maps/Route114/scripts.pory"
+# 529 "data/maps/Route114/scripts.pory"
 	delay 30
-# 513 "data/maps/Route114/scripts.pory"
+# 530 "data/maps/Route114/scripts.pory"
 	applymovement LOCALID_NOIBAT, NoibatMove
-# 514 "data/maps/Route114/scripts.pory"
+# 531 "data/maps/Route114/scripts.pory"
 	playmoncry SPECIES_NOIBAT, CRY_MODE_NORMAL
-# 515 "data/maps/Route114/scripts.pory"
+# 532 "data/maps/Route114/scripts.pory"
 	waitmovement 0
-# 516 "data/maps/Route114/scripts.pory"
+# 533 "data/maps/Route114/scripts.pory"
 	setobjectxyperm LOCALID_NOIBAT, 20, 62
-# 517 "data/maps/Route114/scripts.pory"
+# 534 "data/maps/Route114/scripts.pory"
 	delay 60
-# 518 "data/maps/Route114/scripts.pory"
+# 535 "data/maps/Route114/scripts.pory"
 	msgbox Route114_EventScript_NoibatBerry_Text_0
-# 520 "data/maps/Route114/scripts.pory"
+# 537 "data/maps/Route114/scripts.pory"
 	playmoncry SPECIES_NOIBAT, CRY_MODE_NORMAL
-# 521 "data/maps/Route114/scripts.pory"
+# 538 "data/maps/Route114/scripts.pory"
 	delay 16
-# 522 "data/maps/Route114/scripts.pory"
+# 539 "data/maps/Route114/scripts.pory"
 	setflag 0x2B
-# 523 "data/maps/Route114/scripts.pory"
+# 540 "data/maps/Route114/scripts.pory"
 	goto Route114_EventScript_NoibatJoin
 	return
 
 
 Route114_EventScript_NoibatJoin::
-# 527 "data/maps/Route114/scripts.pory"
+# 544 "data/maps/Route114/scripts.pory"
 	lockall
-# 528 "data/maps/Route114/scripts.pory"
+# 545 "data/maps/Route114/scripts.pory"
 	applymovement LOCALID_NOIBAT, NoibatFacePlayer
-# 529 "data/maps/Route114/scripts.pory"
+# 546 "data/maps/Route114/scripts.pory"
 	checkitem ITEM_POKE_BALL, 1
-# 530 "data/maps/Route114/scripts.pory"
+# 547 "data/maps/Route114/scripts.pory"
 	compare VAR_RESULT, TRUE
 	goto_if_eq Route114_EventScript_NoibatJoin_2
-# 546 "data/maps/Route114/scripts.pory"
+# 563 "data/maps/Route114/scripts.pory"
 	msgbox Route114_EventScript_NoibatJoin_Text_1
 Route114_EventScript_NoibatJoin_1:
-# 550 "data/maps/Route114/scripts.pory"
+# 567 "data/maps/Route114/scripts.pory"
 	releaseall
 	end
 
 Route114_EventScript_NoibatJoin_2:
-# 531 "data/maps/Route114/scripts.pory"
+# 548 "data/maps/Route114/scripts.pory"
 	msgbox NoibatJoin, MSGBOX_YESNO
-# 532 "data/maps/Route114/scripts.pory"
+# 549 "data/maps/Route114/scripts.pory"
 	compare VAR_RESULT, YES
 	goto_if_eq Route114_EventScript_NoibatJoin_5
 	goto Route114_EventScript_NoibatJoin_1
 
 Route114_EventScript_NoibatJoin_5:
-# 533 "data/maps/Route114/scripts.pory"
+# 550 "data/maps/Route114/scripts.pory"
 	playmoncry SPECIES_NOIBAT, CRY_MODE_NORMAL
-# 534 "data/maps/Route114/scripts.pory"
+# 551 "data/maps/Route114/scripts.pory"
 	delay 16
-# 535 "data/maps/Route114/scripts.pory"
+# 552 "data/maps/Route114/scripts.pory"
 	removeobject 5
-# 536 "data/maps/Route114/scripts.pory"
+# 553 "data/maps/Route114/scripts.pory"
 	delay 16
-# 537 "data/maps/Route114/scripts.pory"
+# 554 "data/maps/Route114/scripts.pory"
 	special DrawWholeMapView
-# 538 "data/maps/Route114/scripts.pory"
+# 555 "data/maps/Route114/scripts.pory"
 	setflag 0x2A
-# 539 "data/maps/Route114/scripts.pory"
+# 556 "data/maps/Route114/scripts.pory"
 	givemon SPECIES_NOIBAT, 5, ITEM_NONE, move1 = MOVE_ABSORB, move2 = MOVE_DRAGON_BREATH, move3 = MOVE_ROOST, move4 = MOVE_LEECH_LIFE
-# 540 "data/maps/Route114/scripts.pory"
+# 557 "data/maps/Route114/scripts.pory"
 	playfanfare MUS_OBTAIN_ITEM
-# 541 "data/maps/Route114/scripts.pory"
+# 558 "data/maps/Route114/scripts.pory"
 	msgbox Route114_EventScript_NoibatJoin_Text_0
-# 542 "data/maps/Route114/scripts.pory"
+# 559 "data/maps/Route114/scripts.pory"
 	call NicknameNoibat
 	goto Route114_EventScript_NoibatJoin_1
 
 
 Route114_EventScript_WrongItem::
-# 555 "data/maps/Route114/scripts.pory"
+# 572 "data/maps/Route114/scripts.pory"
 	msgbox Route114_EventScript_WrongItem_Text_0
-# 556 "data/maps/Route114/scripts.pory"
+# 573 "data/maps/Route114/scripts.pory"
 	releaseall
 	end
 
 
 NicknameNoibat::
-# 561 "data/maps/Route114/scripts.pory"
+# 578 "data/maps/Route114/scripts.pory"
 	msgbox NicknameNoibat_Text_0, MSGBOX_YESNO
-# 562 "data/maps/Route114/scripts.pory"
+# 579 "data/maps/Route114/scripts.pory"
 	compare VAR_RESULT, YES
 	goto_if_eq NicknameNoibat_1
-# 567 "data/maps/Route114/scripts.pory"
+# 584 "data/maps/Route114/scripts.pory"
 	releaseall
 	end
 
 NicknameNoibat_1:
-# 563 "data/maps/Route114/scripts.pory"
+# 580 "data/maps/Route114/scripts.pory"
 	call Common_EventScript_GetGiftMonPartySlot
-# 564 "data/maps/Route114/scripts.pory"
+# 581 "data/maps/Route114/scripts.pory"
 	call Common_EventScript_NameReceivedPartyMon
 	return
 
 
 Route114_EventScript_DragonStatue1::
-# 573 "data/maps/Route114/scripts.pory"
+# 590 "data/maps/Route114/scripts.pory"
 	lockall
-# 574 "data/maps/Route114/scripts.pory"
+# 591 "data/maps/Route114/scripts.pory"
 	goto_if_unset 0x2A, Route114_EventScript_DragonStatue1_2
-# 582 "data/maps/Route114/scripts.pory"
+# 599 "data/maps/Route114/scripts.pory"
 	goto_if_unset FLAG_DRAGON_BREATH_DISCOVERED, Route114_EventScript_DragonStatue1_3
-# 631 "data/maps/Route114/scripts.pory"
+# 648 "data/maps/Route114/scripts.pory"
 	goto_if_set FLAG_DRAGON_BREATH_DISCOVERED, Route114_EventScript_DragonStatue1_9
 Route114_EventScript_DragonStatue1_7:
-# 635 "data/maps/Route114/scripts.pory"
+# 652 "data/maps/Route114/scripts.pory"
 	goto_if_set FLAG_DRAGON_BREATH_DISCOVERED, Route114_EventScript_DragonStatue1_6
 Route114_EventScript_DragonStatue1_1:
-# 663 "data/maps/Route114/scripts.pory"
+# 680 "data/maps/Route114/scripts.pory"
 	releaseall
 	end
 
 Route114_EventScript_DragonStatue1_2:
-# 575 "data/maps/Route114/scripts.pory"
+# 592 "data/maps/Route114/scripts.pory"
 	msgbox Route114_EventScript_DragonStatue1_Text_0
-# 578 "data/maps/Route114/scripts.pory"
+# 595 "data/maps/Route114/scripts.pory"
 	releaseall
 	end
 
 Route114_EventScript_DragonStatue1_3:
-# 583 "data/maps/Route114/scripts.pory"
+# 600 "data/maps/Route114/scripts.pory"
 	setvar VAR_TEMP_0, SPECIES_NOIBAT
-# 584 "data/maps/Route114/scripts.pory"
+# 601 "data/maps/Route114/scripts.pory"
 	specialvar VAR_RESULT, CheckLeadMonSpecies
-# 585 "data/maps/Route114/scripts.pory"
+# 602 "data/maps/Route114/scripts.pory"
 	compare VAR_RESULT, TRUE
 	goto_if_eq Route114_EventScript_DragonStatue1_14
-# 624 "data/maps/Route114/scripts.pory"
+# 641 "data/maps/Route114/scripts.pory"
 	msgbox Route114_EventScript_DragonStatue1_Text_0
 	goto Route114_EventScript_DragonStatue1_1
 
 Route114_EventScript_DragonStatue1_4:
-# 632 "data/maps/Route114/scripts.pory"
+# 649 "data/maps/Route114/scripts.pory"
 	msgbox Route114_EventScript_DragonStatue1_Text_10
 	goto Route114_EventScript_DragonStatue1_1
 
 Route114_EventScript_DragonStatue1_5:
-# 636 "data/maps/Route114/scripts.pory"
+# 653 "data/maps/Route114/scripts.pory"
 	checkspecies SPECIES_NOIBAT
-# 637 "data/maps/Route114/scripts.pory"
+# 654 "data/maps/Route114/scripts.pory"
 	compare VAR_RESULT, TRUE
 	goto_if_eq Route114_EventScript_DragonStatue1_17
-# 646 "data/maps/Route114/scripts.pory"
+# 663 "data/maps/Route114/scripts.pory"
 	checkspecies SPECIES_NOIVERN
-# 647 "data/maps/Route114/scripts.pory"
+# 664 "data/maps/Route114/scripts.pory"
 	compare VAR_RESULT, TRUE
 	goto_if_eq Route114_EventScript_DragonStatue1_28
-# 657 "data/maps/Route114/scripts.pory"
+# 674 "data/maps/Route114/scripts.pory"
 	msgbox Route114_EventScript_DragonStatue1_Text_11
 	goto Route114_EventScript_DragonStatue1_1
 
 Route114_EventScript_DragonStatue1_6:
-# 635 "data/maps/Route114/scripts.pory"
+# 652 "data/maps/Route114/scripts.pory"
 	goto_if_unset FLAG_TEMP_1, Route114_EventScript_DragonStatue1_5
 	goto Route114_EventScript_DragonStatue1_1
 
 Route114_EventScript_DragonStatue1_9:
-# 631 "data/maps/Route114/scripts.pory"
+# 648 "data/maps/Route114/scripts.pory"
 	goto_if_set FLAG_TEMP_1, Route114_EventScript_DragonStatue1_4
 	goto Route114_EventScript_DragonStatue1_7
 
 Route114_EventScript_DragonStatue1_14:
-# 586 "data/maps/Route114/scripts.pory"
+# 603 "data/maps/Route114/scripts.pory"
 	msgbox Route114_EventScript_DragonStatue1_Text_1
-# 588 "data/maps/Route114/scripts.pory"
+# 605 "data/maps/Route114/scripts.pory"
 	dynmultichoice 0, 0, TRUE, 4, 0, DYN_MULTICHOICE_CB_NONE, Route114_EventScript_DragonStatue1_Text_2, Route114_EventScript_DragonStatue1_Text_3, Route114_EventScript_DragonStatue1_Text_4, Route114_EventScript_DragonStatue1_Text_5
-# 589 "data/maps/Route114/scripts.pory"
+# 606 "data/maps/Route114/scripts.pory"
 	compare VAR_RESULT, 0
 	goto_if_eq Route114_EventScript_DragonStatue1_20
-# 595 "data/maps/Route114/scripts.pory"
+# 612 "data/maps/Route114/scripts.pory"
 	compare VAR_RESULT, 2
 	goto_if_eq Route114_EventScript_DragonStatue1_21
-# 600 "data/maps/Route114/scripts.pory"
+# 617 "data/maps/Route114/scripts.pory"
 	compare VAR_RESULT, 3
 	goto_if_eq Route114_EventScript_DragonStatue1_22
-# 605 "data/maps/Route114/scripts.pory"
+# 622 "data/maps/Route114/scripts.pory"
 	compare VAR_RESULT, 1
 	goto_if_eq Route114_EventScript_DragonStatue1_23
 	goto Route114_EventScript_DragonStatue1_1
 
 Route114_EventScript_DragonStatue1_17:
-# 638 "data/maps/Route114/scripts.pory"
+# 655 "data/maps/Route114/scripts.pory"
 	msgbox MoveStatueNoibat, MSGBOX_YESNO
-# 639 "data/maps/Route114/scripts.pory"
+# 656 "data/maps/Route114/scripts.pory"
 	delay 16
-# 640 "data/maps/Route114/scripts.pory"
+# 657 "data/maps/Route114/scripts.pory"
 	setflag FLAG_TEMP_1
-# 641 "data/maps/Route114/scripts.pory"
+# 658 "data/maps/Route114/scripts.pory"
 	applymovement LOCALID_DRAGONSTATUE1, StatueShift
-# 642 "data/maps/Route114/scripts.pory"
+# 659 "data/maps/Route114/scripts.pory"
 	setobjectxyperm LOCALID_DRAGONSTATUE1, 5, 48
-# 643 "data/maps/Route114/scripts.pory"
+# 660 "data/maps/Route114/scripts.pory"
 	delay 16
 	goto Route114_EventScript_DragonStatue1_1
 
 Route114_EventScript_DragonStatue1_20:
-# 590 "data/maps/Route114/scripts.pory"
+# 607 "data/maps/Route114/scripts.pory"
 	msgbox Route114_EventScript_DragonStatue1_Text_6
 	goto Route114_EventScript_DragonStatue1_1
 
 Route114_EventScript_DragonStatue1_21:
-# 596 "data/maps/Route114/scripts.pory"
+# 613 "data/maps/Route114/scripts.pory"
 	msgbox Route114_EventScript_DragonStatue1_Text_7
 	goto Route114_EventScript_DragonStatue1_1
 
 Route114_EventScript_DragonStatue1_22:
-# 601 "data/maps/Route114/scripts.pory"
+# 618 "data/maps/Route114/scripts.pory"
 	msgbox Route114_EventScript_DragonStatue1_Text_8
 	goto Route114_EventScript_DragonStatue1_1
 
 Route114_EventScript_DragonStatue1_23:
-# 606 "data/maps/Route114/scripts.pory"
+# 623 "data/maps/Route114/scripts.pory"
 	delay 16
-# 607 "data/maps/Route114/scripts.pory"
+# 624 "data/maps/Route114/scripts.pory"
 	playmoncry SPECIES_NOIBAT, CRY_MODE_NORMAL
-# 608 "data/maps/Route114/scripts.pory"
+# 625 "data/maps/Route114/scripts.pory"
 	waitmoncry
-# 609 "data/maps/Route114/scripts.pory"
+# 626 "data/maps/Route114/scripts.pory"
 	delay 8
-# 610 "data/maps/Route114/scripts.pory"
+# 627 "data/maps/Route114/scripts.pory"
 	playse SE_M_DRAGON_RAGE
-# 611 "data/maps/Route114/scripts.pory"
+# 628 "data/maps/Route114/scripts.pory"
 	msgbox Route114_EventScript_DragonStatue1_Text_9
-# 614 "data/maps/Route114/scripts.pory"
+# 631 "data/maps/Route114/scripts.pory"
 	setflag FLAG_DRAGON_BREATH_DISCOVERED
-# 615 "data/maps/Route114/scripts.pory"
+# 632 "data/maps/Route114/scripts.pory"
 	setflag FLAG_TEMP_1
-# 616 "data/maps/Route114/scripts.pory"
+# 633 "data/maps/Route114/scripts.pory"
 	applymovement LOCALID_DRAGONSTATUE1, StatueShift
-# 617 "data/maps/Route114/scripts.pory"
+# 634 "data/maps/Route114/scripts.pory"
 	setobjectxyperm LOCALID_DRAGONSTATUE1, 5, 48
-# 618 "data/maps/Route114/scripts.pory"
+# 635 "data/maps/Route114/scripts.pory"
 	delay 16
 	goto Route114_EventScript_DragonStatue1_1
 
 Route114_EventScript_DragonStatue1_28:
-# 648 "data/maps/Route114/scripts.pory"
+# 665 "data/maps/Route114/scripts.pory"
 	msgbox MoveStatueNoivern, MSGBOX_YESNO
-# 649 "data/maps/Route114/scripts.pory"
+# 666 "data/maps/Route114/scripts.pory"
 	delay 16
-# 650 "data/maps/Route114/scripts.pory"
+# 667 "data/maps/Route114/scripts.pory"
 	setflag FLAG_TEMP_1
-# 651 "data/maps/Route114/scripts.pory"
+# 668 "data/maps/Route114/scripts.pory"
 	applymovement LOCALID_DRAGONSTATUE1, StatueShift
-# 652 "data/maps/Route114/scripts.pory"
+# 669 "data/maps/Route114/scripts.pory"
 	setobjectxyperm LOCALID_DRAGONSTATUE1, 5, 48
-# 653 "data/maps/Route114/scripts.pory"
+# 670 "data/maps/Route114/scripts.pory"
 	delay 16
 	goto Route114_EventScript_DragonStatue1_1
 
 
-# 667 "data/maps/Route114/scripts.pory"
+# 684 "data/maps/Route114/scripts.pory"
 NoibatMove:
-# 668 "data/maps/Route114/scripts.pory"
+# 685 "data/maps/Route114/scripts.pory"
 	emote_exclamation_mark
-# 669 "data/maps/Route114/scripts.pory"
+# 686 "data/maps/Route114/scripts.pory"
 	delay_16
-# 670 "data/maps/Route114/scripts.pory"
+# 687 "data/maps/Route114/scripts.pory"
 	walk_left
-# 670 "data/maps/Route114/scripts.pory"
+# 687 "data/maps/Route114/scripts.pory"
 	walk_left
-# 670 "data/maps/Route114/scripts.pory"
+# 687 "data/maps/Route114/scripts.pory"
 	walk_left
-# 671 "data/maps/Route114/scripts.pory"
+# 688 "data/maps/Route114/scripts.pory"
 	face_up
 	step_end
 
-# 674 "data/maps/Route114/scripts.pory"
+# 691 "data/maps/Route114/scripts.pory"
 NoibatFacePlayer:
-# 675 "data/maps/Route114/scripts.pory"
+# 692 "data/maps/Route114/scripts.pory"
 	delay_8
-# 676 "data/maps/Route114/scripts.pory"
+# 693 "data/maps/Route114/scripts.pory"
 	face_up
 	step_end
 
-# 679 "data/maps/Route114/scripts.pory"
+# 696 "data/maps/Route114/scripts.pory"
 StatueShift:
-# 680 "data/maps/Route114/scripts.pory"
+# 697 "data/maps/Route114/scripts.pory"
 	walk_left
 	step_end
 
@@ -1221,130 +1252,130 @@ Route114_EventScript_FirstFreezeDry_Text_9:
 	.string "It didn't seem to have any effect.$"
 
 Route114_EventScript_SecretDoor_Text_0:
-# 471 "data/maps/Route114/scripts.pory"
+# 488 "data/maps/Route114/scripts.pory"
 	.string "The gate is locked.$"
 
 Route114_EventScript_BerryPedestal_Text_0:
-# 494 "data/maps/Route114/scripts.pory"
+# 511 "data/maps/Route114/scripts.pory"
 	.string "A stone pedestal. It appears to be\n"
 	.string "stained with juice.$"
 
 Route114_EventScript_BerryPedestal_Text_1:
-# 504 "data/maps/Route114/scripts.pory"
+# 521 "data/maps/Route114/scripts.pory"
 	.string "A stone pedestal, stained with juice.$"
 
 Route114_EventScript_NoibatBerry_Text_0:
-# 518 "data/maps/Route114/scripts.pory"
+# 535 "data/maps/Route114/scripts.pory"
 	.string "A Noibat perches on the pedestal\n"
 	.string "and happily eats the berry.$"
 
 Route114_EventScript_NoibatJoin_Text_0:
-# 541 "data/maps/Route114/scripts.pory"
+# 558 "data/maps/Route114/scripts.pory"
 	.string "Noibat joined the party!$"
 
 Route114_EventScript_NoibatJoin_Text_1:
-# 546 "data/maps/Route114/scripts.pory"
+# 563 "data/maps/Route114/scripts.pory"
 	.string "Noibat eyes you closely. It seems\n"
 	.string "like it wants to join your party, but\l"
 	.string "you don't have any Poké Balls.$"
 
 Route114_EventScript_WrongItem_Text_0:
-# 555 "data/maps/Route114/scripts.pory"
+# 572 "data/maps/Route114/scripts.pory"
 	.string "Nothing happened.$"
 
 NicknameNoibat_Text_0:
-# 561 "data/maps/Route114/scripts.pory"
+# 578 "data/maps/Route114/scripts.pory"
 	.string "Give Noibat a nickname?$"
 
 Route114_EventScript_DragonStatue1_Text_0:
-# 575 "data/maps/Route114/scripts.pory"
+# 592 "data/maps/Route114/scripts.pory"
 	.string "A menacing dragon statue blocks the\n"
 	.string "path to Meteor Falls. Its eyes are\l"
 	.string "dull and grey.$"
 
 Route114_EventScript_DragonStatue1_Text_1:
-# 586 "data/maps/Route114/scripts.pory"
+# 603 "data/maps/Route114/scripts.pory"
 	.string "A dragon statue blocks the path.\n"
 	.string "Have Noibat use a move?$"
 
 Route114_EventScript_DragonStatue1_Text_2:
-# 588 "data/maps/Route114/scripts.pory"
+# 605 "data/maps/Route114/scripts.pory"
 	.string "Absorb$"
 
 Route114_EventScript_DragonStatue1_Text_3:
-# 588 "data/maps/Route114/scripts.pory"
+# 605 "data/maps/Route114/scripts.pory"
 	.string "Dragon Breath$"
 
 Route114_EventScript_DragonStatue1_Text_4:
-# 588 "data/maps/Route114/scripts.pory"
+# 605 "data/maps/Route114/scripts.pory"
 	.string "Roost$"
 
 Route114_EventScript_DragonStatue1_Text_5:
-# 588 "data/maps/Route114/scripts.pory"
+# 605 "data/maps/Route114/scripts.pory"
 	.string "Leech Life$"
 
 Route114_EventScript_DragonStatue1_Text_6:
-# 590 "data/maps/Route114/scripts.pory"
+# 607 "data/maps/Route114/scripts.pory"
 	.string "Noibat tried to absorb the statue.\n"
 	.string "Even though the statue is made of\l"
 	.string "rock, it had no effect.$"
 
 Route114_EventScript_DragonStatue1_Text_7:
-# 596 "data/maps/Route114/scripts.pory"
+# 613 "data/maps/Route114/scripts.pory"
 	.string "Noibat found a nook in the statue and\n"
 	.string "took a nap.$"
 
 Route114_EventScript_DragonStatue1_Text_8:
-# 601 "data/maps/Route114/scripts.pory"
+# 618 "data/maps/Route114/scripts.pory"
 	.string "Noibat ran a blood test on the statue.\p"
 	.string "Its white blood cell count is a bit low.$"
 
 Route114_EventScript_DragonStatue1_Text_9:
-# 611 "data/maps/Route114/scripts.pory"
+# 628 "data/maps/Route114/scripts.pory"
 	.string "With proof of Noibat's draconic power,\n"
 	.string "the statue's eyes glow red, and it\l"
 	.string "shifts aside.$"
 
 Route114_EventScript_DragonStatue1_Text_10:
-# 632 "data/maps/Route114/scripts.pory"
+# 649 "data/maps/Route114/scripts.pory"
 	.string "The statue's eyes are glowing red.$"
 
 Route114_EventScript_DragonStatue1_Text_11:
-# 657 "data/maps/Route114/scripts.pory"
+# 674 "data/maps/Route114/scripts.pory"
 	.string "A dragon statue blocks the path.$"
 
 MoveStatueNoibat::
-# 683 "data/maps/Route114/scripts.pory"
+# 700 "data/maps/Route114/scripts.pory"
 	.string "A dragon statue blocks the path.\p"
 	.string "Have Noibat use Dragon Breath?$"
 
 MoveStatueNoivern::
-# 688 "data/maps/Route114/scripts.pory"
+# 705 "data/maps/Route114/scripts.pory"
 	.string "A dragon statue blocks the path.\p"
 	.string "Have Noivern use Dragon Pulse?$"
 
 NoibatJoin::
-# 693 "data/maps/Route114/scripts.pory"
+# 710 "data/maps/Route114/scripts.pory"
 	.string "Noibat eyes you closely. It seems\n"
 	.string "like it wants to join your party.\p"
 	.string "Use a Poké Ball?$"
 
 MakeBridgeEevee::
-# 699 "data/maps/Route114/scripts.pory"
+# 716 "data/maps/Route114/scripts.pory"
 	.string "The water here is icy.\n"
 	.string "Have Eevee use Freeze Dry?$"
 
 MakeBridgeGlaceon::
-# 704 "data/maps/Route114/scripts.pory"
+# 721 "data/maps/Route114/scripts.pory"
 	.string "The water here is icy.\n"
 	.string "Have Glaceon use Sheer Cold?$"
 
 OpenDoor::
-# 709 "data/maps/Route114/scripts.pory"
+# 726 "data/maps/Route114/scripts.pory"
 	.string "The gate is locked. Try the Berry Key?$"
 
 PlaceItem::
-# 713 "data/maps/Route114/scripts.pory"
+# 730 "data/maps/Route114/scripts.pory"
 	.string "A stone pedestal. It appears to be\n"
 	.string "stained with juice.\p"
 	.string "Place an item?$"

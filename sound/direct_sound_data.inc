@@ -3,6 +3,10 @@ DirectSoundWaveData_sc88pro_glockenspiel::
 	.incbin "sound/direct_sound_samples/sc88pro_glockenspiel.bin"
 
 	.align 2
+DirectSoundWaveData_casio_piano::
+	.incbin "sound/direct_sound_samples/casio_piano.bin"
+
+	.align 2
 DirectSoundWaveData_sc88pro_organ2::
 	.incbin "sound/direct_sound_samples/sc88pro_organ2.bin"
 
