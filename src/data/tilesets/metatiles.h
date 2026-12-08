@@ -415,9 +415,6 @@ const u16 gMetatileAttributes_PorytilesPrimaryTutorial[] = INCBIN_U16("data/tile
 const u16 gMetatiles_GeneralNew[] = INCBIN_U16("data/tilesets/primary/general_new/metatiles.bin");
 const u16 gMetatileAttributes_GeneralNew[] = INCBIN_U16("data/tilesets/primary/general_new/metatile_attributes.bin");
 
-const u16 gMetatiles_GeneralSnow[] = INCBIN_U16("data/tilesets/primary/general_snow/metatiles.bin");
-const u16 gMetatileAttributes_GeneralSnow[] = INCBIN_U16("data/tilesets/primary/general_snow/metatile_attributes.bin");
-
 const u16 gMetatiles_GeneralSnowy[] = INCBIN_U16("data/tilesets/primary/general_snowy/metatiles.bin");
 const u16 gMetatileAttributes_GeneralSnowy[] = INCBIN_U16("data/tilesets/primary/general_snowy/metatile_attributes.bin");
 

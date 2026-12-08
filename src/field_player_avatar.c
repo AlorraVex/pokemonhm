@@ -2278,7 +2278,7 @@ void CreateIceBridge(void)
     GetXYCoordsOneStepInFrontOfPlayer(&position.x, &position.y);
     while (MetatileBehavior_IsIcyWater(MapGridGetMetatileBehaviorAt(position.x, position.y)) == TRUE)
     {
-        MapGridSetMetatileIdAt(position.x, position.y, METATILE_General_IceBridgePlaceholder); //replace with real IceBridge tile once made
+        MapGridSetMetatileIdAt(position.x, position.y, METATILE_Fallarbor_N_IceBridge);
         MoveCoords(direction, &position.x, &position.y);
     }
 
@@ -2300,7 +2300,7 @@ void CreateIceLake(void)
         {
             for (y = lefty; y <= righty; y++){
             {
-                MapGridSetMetatileIdAt(x, y, METATILE_General_IceBridgePlaceholder);
+                MapGridSetMetatileIdAt(x, y, METATILE_MeteorFalls_N_IceBridge);
             }
             }
         }
@@ -2315,7 +2315,9 @@ bool32 IsBridgeBuilt(void)
 
     if(MetatileBehavior_IsIcyWater(tilebehavior) == TRUE)
         return FALSE;
-
-    return TRUE;
+    
+    else{
+        return TRUE;
+    }
 
 }
