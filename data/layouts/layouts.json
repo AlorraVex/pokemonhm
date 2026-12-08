@@ -1315,8 +1315,8 @@
       "name": "Route114_FossilManiacsTunnel_Layout",
       "width": 13,
       "height": 26,
-      "primary_tileset": "gTileset_General",
-      "secondary_tileset": "gTileset_Fallarbor",
+      "primary_tileset": "gTileset_GeneralSnowy",
+      "secondary_tileset": "gTileset_Fallarbor_N",
       "border_filepath": "data/layouts/Route114_FossilManiacsTunnel/border.bin",
       "blockdata_filepath": "data/layouts/Route114_FossilManiacsTunnel/map.bin",
       "layout_version": "emerald"
